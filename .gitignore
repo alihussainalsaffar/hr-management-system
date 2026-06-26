@@ -1,0 +1,30 @@
+# Compiled class files
+*.class
+
+# NetBeans / Ant build output
+/build/
+/dist/
+/nbproject/private/
+
+# Packaged artifacts
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Cloud / editor / OS junk
+*.cloud
+.cloud/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+__MACOSX/

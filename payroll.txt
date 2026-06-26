@@ -1,0 +1,53 @@
+PayRoll Report
+Issue Date: 2026-01-16
+
+Department name : Marketing
+Department id : 500
+Employee id : 1000
+Employee name : Martin Wright
+Employee fortnight salary : $2,491.55
+Employee id : 1001
+Employee name : Jenny Canovan
+Employee fortnight salary : $2,265.04
+Employee id : 1002
+Employee name : Thomas Hedinger
+Employee fortnight salary : $2,059.13
+Employee id : 1003
+Employee name : Lara Masciowicz
+Employee fortnight salary : $3,113.34
+
+Total fortnight salary : $9,929.06
+
+Department name : Sales
+Department id : 501
+Employee id : 1004
+Employee name : Jeremy Pfeifer
+Employee fortnight salary : $3,113.34
+Employee id : 1005
+Employee name : Candace du Mars
+Employee fortnight salary : $2,491.55
+Employee id : 1006
+Employee name : Bamekan Sivabulasandaram
+Employee fortnight salary : $1,871.94
+Employee id : 1007
+Employee name : John Provis
+Employee fortnight salary : $2,740.70
+Employee id : 1008
+Employee name : Davina Coulston
+Employee fortnight salary : $2,265.04
+
+Total fortnight salary : $12,482.57
+
+Department name : Accounting
+Department id : 502
+Employee id : 1009
+Employee name : Narelle Wilkins
+Employee fortnight salary : $3,705.24
+Employee id : 1010
+Employee name : Lawrence Dooley
+Employee fortnight salary : $2,740.70
+
+Total fortnight salary : $6,445.94
+
+
+Total fortnights salary for all departments: $28,857.57
